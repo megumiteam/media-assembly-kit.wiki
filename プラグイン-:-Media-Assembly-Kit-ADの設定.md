@@ -1,6 +1,8 @@
 キットに含まれる「Media Assembly Kit AD」ではGoogleアドセンスなどの表示場所やコードを管理できます。
 このキットではWordPressプラグインで `<head>` タグ内にコードを出力したり投稿の前後に広告を表示するプラグインを利用できませんので、こちらのプラグインをご活用ください。
 
+設定内容は Media Assembly Kit JSON REST API プラグインによってエンドポイントが追加されるのでJSON形式での取得が可能です。
+
 ![screenshot](http://media-assembly-kit.com/wp-content/uploads/2015/01/Media-Assembly-Kit-AD.png)
 
 ## 基本設定
